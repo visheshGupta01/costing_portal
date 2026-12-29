@@ -1,0 +1,1 @@
+"use client";import {useEffect} from "react";import {useParams,useRouter} from "next/navigation";export default function EditRoute(){const {id}=useParams<{id:string}>(),router=useRouter();useEffect(()=>{router.replace("/costings/new?edit="+id)},[id,router]);return <div className="p-10 muted">Opening editor…</div>}
