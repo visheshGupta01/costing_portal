@@ -6,9 +6,21 @@ datasource db {
   url       = env("DATABASE_URL")
   directUrl = env("DIRECT_URL")
 }
-enum Role { ADMIN USER }
-enum CostingStatus { DRAFT FINAL }
-enum ItemCategory { ACCESSORY PROCESS PACKAGING }
+enum Role {
+  ADMIN
+  USER
+}
+
+enum CostingStatus {
+  DRAFT
+  FINAL
+}
+
+enum ItemCategory {
+  ACCESSORY
+  PROCESS
+  PACKAGING
+}
 model User {
   id           String   @id @default(cuid())
   name         String
